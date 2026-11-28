@@ -31,6 +31,7 @@
 | [[Casai]] | Block | Underneath a Runic Catalyst chest under a one-block cactus, atop a northeastern butte east of Athrah. Sits on top of a diamond block. | (-2475, 124, -1575) |
 | [[Mt. Ebonfire]] | Block | Underneath a fully buried quartz cross, in a nondescript bowl in northeastern Mt. Ebonfire.[^1] | (-2503, 131, 145) |
 | [[Ebony Veldt]] | Block | In a fully buried blackstone room, in the water northeast of the Ebony Veldt tower. Indicated by a single gold ore block at the bottom of the water, above the room. | (-1919, 29, 982) |
+| [[Nimahj Swamp]] | Item (Item Frame) | Visible on a table near the end of [[Exodus Vault]]. Only accessible following the 50% completion event. | (-2731 16 2144) |
 | [[Anyr'Nogur]] | Block | Two blocks below the surface, directly over the Graviton Crucible in [[Exodus Vault]]. | (-2735, 86, 2049) |
 | [[Crimson Gorge]] | Block | Atop a small bridge, in the winding lava river in the northwest Crimson Gorge. | (-3223, 78, 5467) |
 | [[Hellcrags]] | Item (Chest) | In a loot chest, on an island within a lava lake in the northeastern Hellcrags. | (-3287, 70, 5588) |

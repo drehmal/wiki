@@ -270,5 +270,5 @@ The sky phenomena are hard-coded to appear based on the world time. If the dayli
 [^1]: It is unclear whether the "mainland" mentioned in [[Tenebrae]] is the primary island of [[Sahd]] or the [[Overworld|central continent]].
 [^2]: This visual effect can be bypassed by pressing F1 to hide your HUD.
 [^3]: Renamed "Silent Obsidian" by the resource pack.
-[^4]: This assumes that a standard Meigoh year is equivalent to a standard Drehmal calendar year.
+[^4]: It was revealed in the [[Drehmal_v23#november-2026|November 2026 teaser]] that Meigoh actually used Tidal Years to track their time instead of the standard Avihm-based calendar. Year length is the same across both systems.
 [^5]: It is unknown what "OSLIN" stands for.

@@ -166,7 +166,7 @@ Instead of an image accompanied by a description, this teaser was instead the fi
 <iframe width="560" height="315" src="https://www.youtube.com/embed/wTYWXVwzdgg?" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 > The River of Souls video on YouTube
 
-Heavily orchestral with an eastern-style instrumental arrangement, River of Souls has a musical style unlike any seen before in the Apotheosis update. The thumbnail appears to depict some sort of small wooden hut on a hillside surrounded by trees, fungi and other exotic flora. While much cannot be gleamed from the track alone, a literal interpretation of the title "River of Souls" implies is that this is the location music for the so-called "River of Souls" (or a location whose function includes being a "river of souls"), from where the image is sourced. 
+Heavily orchestral with an eastern-style instrumental arrangement, River of Souls has a musical style unlike any seen before in the Apotheosis update. The thumbnail appears to depict some sort of small wooden hut on a hillside surrounded by trees, fungi and other exotic flora. While much cannot be gleaned from the track alone, a literal interpretation of the title "River of Souls" implies is that this is the location music for the so-called "River of Souls" (or a location whose function includes being a "river of souls"), from where the image is sourced. 
 
 ![[river_of_souls_art.jpg|400]]
 > An illustrated rendition of the background image by HiscottiBiscotti used for the single release of River of Souls on streaming platforms.

@@ -161,9 +161,9 @@ This teaser was released on September 23, 2026. Present in the image is a dry, a
 
 ### October 2026
 
-Instead of an image accompanied by a description, this teaser was instead the first full public release of a track from 2.3's updated soundtrack. Released on October 23, 2026, this specific track was said to be for 2.3's post-game experience. Titled "[River of Souls](https://www.youtube.com/watch?v=wTYWXVwzdgg&feature=youtu.be)", it was composed by Sonos Vitae, a new addition to the Drehmal music-making team. In the coming weeks, River of Souls would be available on most streaming platforms.
+Instead of an image accompanied by a description, this teaser was instead the first full public release of a track from 2.3's updated soundtrack. Released on October 23, 2026, this specific track was said to be for 2.3's post-game experience. Titled "[River of Souls](https://www.youtube.com/watch?v=wTYWXVwzdgg&feature=youtu.be)", it was created by Sonos Vitae, a new composer on the Drehmal team for 2.3. The track was released as a single on streaming platforms on November 15, 2026.
 
-<iframe width="560" height="315" src="https://youtu.be/wTYWXVwzdgg?" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wTYWXVwzdgg?" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 > The River of Souls video on YouTube
 
 Heavily orchestral with an eastern-style instrumental arrangement, River of Souls has a musical style unlike any seen before in the Apotheosis update. The thumbnail appears to depict some sort of small wooden hut on a hillside surrounded by trees, fungi and other exotic flora. While much cannot be gleamed from the track alone, a literal interpretation of the title "River of Souls" implies is that this is the location music for the so-called "River of Souls" (or a location whose function includes being a "river of souls"), from where the image is sourced. 

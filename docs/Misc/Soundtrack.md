@@ -173,3 +173,12 @@ In addition to the main 51 songs, there are 3 additional bonus tracks which may 
     | [The Mountain of Holes](https://youtu.be/k_dB8MBCEDk?) | Outside of [[Mt. Yavhlix]]. | Very faint ambience when standing outside of the door. |
     | [Fear and Madness](https://youtu.be/ASLPyUvMR4Q?) |  Inside of Mt. Yavhlix. | More prominent ambience in the [[Primary Energy Collection Facility]], with more jarring noises. |
     | [Resonant Halls](https://youtu.be/PaxLkUCB7Lk?) | In the [[Resonant Halls]] | A further iteration of the previous two tracks. |
+
+## 2.3 Original Soundtrack
+
+A new and updated soundtrack has been teased for the yet-to-be-released [[Drehmal_v23|version 2.3]] update, featuring new tracks and composers. 
+
+![[river_of_souls_art.jpg|400]]
+> Illustrated cover art by HiscottiBiscotti used for the single release of River of Souls on streaming platforms.
+
+One such track was also revealed as part of the [[Drehmal_v23#october-2026|October 2026]] monthly teaser, named "[River of Souls](https://www.youtube.com/watch?v=wTYWXVwzdgg&feature=youtu.be)", and said to be part of 2.3's "post-game experience". This track was by a brand-new composer: Sonos Vitae. River of Souls is currently available on all the same streaming platforms that the current soundtrack is available on.

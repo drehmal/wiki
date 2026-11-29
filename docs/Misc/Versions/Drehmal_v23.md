@@ -155,7 +155,27 @@ The next teaser was released on August 22, 2026. The image focuses on the larger
 
 ### September 2026
 
-The most recent teaser was released on September 23, 2026. Present in the image is a dry, arid region with giant mushrooms growing behind scorched and burnt trees. Judging by the description, this area likely is the [[South Heartwood]] after the scarring wrought by the [[Empire of Maelihs]] through the [[Skullmother]] at the climax of the [[Dune Wars]]. The description of the image also gives some further context to the offhanded mention of "Virzhoun" in the [[Drehmal_v23#March 2026|March 2026 teaser]], setting them up in opposition to the Malkrahd, a never-before mentioned faction. According to the description, the conflict between these "two great war hawks" in the South Heartwood was only broken by an "unprecedented escalation", most likely being the aforementioned desolation.
+This teaser was released on September 23, 2026. Present in the image is a dry, arid region with giant mushrooms growing behind scorched and burnt trees. Judging by the description, this area likely is the [[South Heartwood]] after the scarring wrought by the [[Empire of Maelihs]] through the [[Skullmother]] at the climax of the [[Dune Wars]]. The description of the image also gives some further context to the offhanded mention of "Virzhoun" in the [[Drehmal_v23#March 2026|March 2026 teaser]], setting them up in opposition to the Malkrahd, a never-before mentioned faction. According to the description, the conflict between these "two great war hawks" in the South Heartwood was only broken by an "unprecedented escalation", most likely being the aforementioned desolation.
 
-![[teaser_sep_26.png]]
 > For two great war hawks, the tumultuous dawn of the Third Avihm presented a long-awaited opportunity. The forces of Virzhoun and Malkrahd clashed in the South Heartwood for years, their deadlock only broken by an unprecedented escalation. Every soul in Drehmal knows of the desolation that ensued, but nobody—not even the Burnt Lord himself—fully understands the true nature of the event.
+
+### October 2026
+
+Instead of an image accompanied by a description, this teaser was instead the first full public release of a track from 2.3's updated soundtrack. Released on October 23, 2026, this specific track was said to be for 2.3's post-game experience. Titled "[River of Souls](https://www.youtube.com/watch?v=wTYWXVwzdgg&feature=youtu.be)", it was composed by Sonos Vitae, a new addition to the Drehmal music-making team. In the coming weeks, River of Souls would be available on most streaming platforms.
+
+<iframe width="560" height="315" src="https://www.youtube.com/watch?v=wTYWXVwzdgg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+> The River of Souls video on YouTube
+
+Heavily orchestral with an eastern-style instrumental arrangement, River of Souls has a musical style unlike any seen before in the Apotheosis update. The thumbnail appears to depict some sort of small wooden hut on a hillside surrounded by trees, fungi and other exotic flora. While much cannot be gleamed from the track alone, a literal interpretation of the title "River of Souls" implies is that this is the location music for the so-called "River of Souls" (or a location whose function includes being a "river of souls"), from where the image is sourced. 
+
+![[river_of_souls_art.jpg|400]]
+> An illustrated rendition of the background image by HiscottiBiscotti used for the single release of River of Souls on streaming platforms.
+
+### November 2026
+
+The most recent teaser was released on November 23, 2026. A bird's eye view of some sort of island archipelago or other coastal region near the ocean, there is what appears to be a thriving coral reef with a number of massive pink flowers growing up to the water's surface. Considering the nature of the accompanying caption and the visible terrain, the location of this image would likely be somewhere in the southeastern quadrant of Drehmal. 
+
+Confirming what was heavily implied in [[Archived Memory 2]], there was once some sort of feud or other militarised conflict between the Virzhoun and Kankatorans. The figure Queen Dizhe and the Seafoam Dynasty that she represents is wholly new, along with the name of these new "Tidal Years". However, the concept of Tidal Years was actually introduced back in Archived Memory 2 through the year listed in [[Imperial Orders]]. The Tidal Calendar starts exactly 600 years before the start of the 2nd Avihm, implying that something of consequence happened that year to spark the birth of a new calendar system.
+
+![[teaser_nov_26.png]]
+> "Pay the Kankatorans any dues they ask. To sail the untamed southeastern reefs in anything larger than a canoe is a death wish." - Queen Dizhe of the Seafoam Dynasty to officers in the Virzhoun Navy, Av2 735/Tidal Year 1335

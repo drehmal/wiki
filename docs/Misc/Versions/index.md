@@ -70,7 +70,10 @@ v2.2.2 is the current version of the map as of April 15, 2025. It is primarily a
 
 !!! info "Main Article: [[Drehmal v23|Drehmal v2.3]]"
 
-[[Drehmal v23|Drehmal v2.3]] is a confirmed update currently in development as of October 2025, announced on the [five-year anniversary of Drehmal v2](https://www.drehmal.net/post/five-years-of-drehmal). It is the only version of the map in active development at this time. As of writing, the final update is likely to surpass the monumental changes made in version 2.2, although the main story will remain the same. Features and other additions have been periodically released in the form of monthly teasers, developer commentary, and the two [[Archived Memory 1|Archived]] [[Archived Memory 2|Memories]]. These include expanded-upon history and lore, terrain and town overhauls to the same level of quality found in 2.2, as well as a post-game experience described as a "sister story" to the main game.
+[[Drehmal v23|Drehmal v2.3]] is a confirmed update currently in development, announced on the [five-year anniversary of Drehmal v2](https://www.drehmal.net/post/five-years-of-drehmal). As of writing, the final update is likely to surpass the monumental changes made in version 2.2, although the main story will remain the same. Features and other additions have been periodically released in the form of monthly teasers, developer commentary, and the two "Archived Memory" playable teasers (1). These include expanded-upon history and lore, terrain and town overhauls to the same level of quality found in 2.2, as well as a post-game experience described as a "sister story" to the main game.
+{ .annotate }
+
+1. See [[Archived Memory 1]] and [[Archived Memory 2]].
 
 ## v3 (April Fools 2021)
 

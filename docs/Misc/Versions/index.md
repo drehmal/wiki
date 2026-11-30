@@ -70,7 +70,7 @@ v2.2.2 is the current version of the map as of April 15, 2025. It is primarily a
 
 !!! info "Main Article: [[Drehmal v23|Drehmal v2.3]]"
 
-[[Drehmal v23|Drehmal v2.3]] is a confirmed update currently in development as of October 2025, announced on the [five-year anniversary of Drehmal v2](https://www.drehmal.net/post/five-years-of-drehmal). Believed to be centered around bringing old points of interest and towns up to the 2.2 standard of quality, it is the only version of the map in active development at this time.
+[[Drehmal v23|Drehmal v2.3]] is a confirmed update currently in development as of October 2025, announced on the [five-year anniversary of Drehmal v2](https://www.drehmal.net/post/five-years-of-drehmal). It is the only version of the map in active development at this time. As of writing, the final update is likely to surpass the monumental changes made in version 2.2, although the main story will remain the same. Features and other additions have been periodically released in the form of monthly teasers, developer commentary, and the two [[Archived Memory 1|Archived]] [[Archived Memory 2|Memories]]. These include expanded-upon history and lore, terrain and town overhauls to the same level of quality found in 2.2, as well as a post-game experience described as a "sister story" to the main game.
 
 ## v3 (April Fools 2021)
 
@@ -81,7 +81,7 @@ Drehmal v3 was a special joke update released on April 1, 2021. A heavily dated 
 
 ## Prime MΩTOR OIL (April Fools 2026)
 
-!!! info "Main Article: [[PRIME MOTOR OIL]]
+!!! info "Main Article: [[PRIME MOTOR OIL]]"
     If you want to play Drehmal: PRIME MΩTOR OIL, navigate to the main page above.
 
 Drehmal: PRIME MΩTOR OIL was an April Fools joke release, posted on April 1st, 2026. It is an ice boat racing map created using Drehmal's 2.2 terrain, which was hosted on a public server as a community event and also released as a singleplayer download.
